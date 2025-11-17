@@ -1,0 +1,58 @@
+.header {
+  display: flex;
+  justify-content: center;
+  padding: 16px 0 16px 0;
+}
+
+.header__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1320px;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+}
+
+.header__logo p {
+  padding-left: 8px;
+  font-size: 18px;
+  line-height: 120%;
+}
+
+.header__menu-list {
+  display: flex;
+  list-style: none;
+  gap: 32px;
+}
+
+.header__menu-item {
+  font-size: 14px;
+  line-height: 120%;
+  letter-spacing: 2%;
+  color: var(--text-first-color);
+  cursor: pointer;
+}
+
+.header__menu-item:hover {
+  color: var(--text-first-color-hover);
+}
+
+.languges {
+  display: flex;
+  align-items: center;
+}
+
+.languges p {
+  font-size: 14px;
+  line-height: 120%;
+  letter-spacing: 2%;
+  padding-left: 4px;
+}
+
+.icon {
+  padding-left: 9px;
+}
