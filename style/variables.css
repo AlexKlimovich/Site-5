@@ -1,4 +1,11 @@
 :root {
-  --text-first-color: #000;
+  --text-first-color: #08192a;
   --text-first-color-hover: #c6363c;
+  --bg-color: #f9f9f9;
+  --hr-line: #f3f3f4;
+  --text-second-color: #feffff;
+  --text-third-color: #9da3ab;
+  --bg-color-2: #08192a;
+  --bg-color-author: #3a4755;
+  --text-four-color: #394653;
 }
